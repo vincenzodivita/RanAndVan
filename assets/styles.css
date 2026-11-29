@@ -31,3 +31,28 @@ General Settings
 	--color-danger: crimson;
 	--color-info: dodgerblue;
 }
+
+/* Base Layout & Typography */
+
+body {
+	background-color: var(--color-bg);
+	color: var(--color-text-primary);
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+h1 {
+	color: var(--color-primary);
+}
+
+/* Button Components */
+
+button {
+	background-color: var(--color-primary);
+	color: var(--color-surface);
+	border: none;
+	padding: 0.5rem 1rem;
+}
+
+button:hover {
+	background-color: var(--color-primary-hover);
+}

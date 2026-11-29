@@ -7,8 +7,27 @@ General Settings
 *,
 *::after,
 *::before {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
 }
 
+/* Color Palette */
+
+:root {
+	--color-primary: royalblue;
+	--color-primary-hover: darkblue;
+	--color-secondary: slategray;
+
+	--color-bg: whitesmoke;
+	--color-surface: white;
+	--color-border: lightgray;
+
+	--color-text-primary: black;
+	--color-text-secondary: dimgray;
+
+	--color-success: forestgreen;
+	--color-warning: darkorange;
+	--color-danger: crimson;
+	--color-info: dodgerblue;
+}

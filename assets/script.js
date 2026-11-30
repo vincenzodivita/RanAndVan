@@ -2,10 +2,9 @@
 	'use strict';
 	
 	const btn = document.querySelector("#btn");
-	btn.addEventListener('click', count);
+	btn.addEventListener('click', ()=>{randomNumber(1,16)});
 	
-	let i=0;
-	function count(){
-		console.log(++i);	
+	function randomNumber(minNumber, maxNumber){
+		console.log(Math.floor(Math.random() * (maxNumber-minNumber+1)) + minNumber);	
 	}
 })();
